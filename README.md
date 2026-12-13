@@ -40,10 +40,13 @@ For online only events please set `online: true` in the template. They will show
 
 Running locally
 ---------------
+Use Ruby 3.4 to match the Jekyll build workflow.
+
 ![Build Jekyll Pages](https://github.com/AndroidStudyGroup/conferences/workflows/Build%20Jekyll%20Pages/badge.svg)
 
 ```
-bundle install --path vendor/bundle
+bundle config set --local path vendor/bundle
+bundle install
 bundle exec jekyll serve
 ```
 
